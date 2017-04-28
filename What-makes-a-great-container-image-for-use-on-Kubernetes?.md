@@ -12,7 +12,7 @@ Defining [Liveness and readiness probes](https://kubernetes.io/docs/tasks/config
 
 What constitutes a great health check?
 
-Source material:
+Ref:
 https://www.ianlewis.org/en/using-kubernetes-health-checks
 
 ### Performance monitoring
@@ -25,7 +25,7 @@ What statistics are generally useful for:
 3. uSvcs that don't contain app specific logic (e.g. message queues, memcache, etc)
 4. Services that the app depends on that are not running inside Kubernetes (e.g. the mainframe)
 
-Source: https://github.com/prometheus/prometheus/tree/master/documentation/examples/kubernetes-rabbitmq
+Ref: https://github.com/prometheus/prometheus/tree/master/documentation/examples/kubernetes-rabbitmq
 
 ### Logging behavior
 
