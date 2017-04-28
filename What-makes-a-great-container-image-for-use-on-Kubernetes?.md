@@ -6,7 +6,7 @@ What's the equivalent set of best practices if I'm targeting a Kubernetes platfo
 
 ## Specific Questions
 
-* Health checking
+### Health checking
 
 Defining [Liveness and readiness probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/) is a best practice and improves reliability of the application as a whole by enabling the scheduler to make better decisions. Kubernetes supports many types of health checks but 
 
@@ -15,7 +15,7 @@ What constitutes a great health check?
 Source material:
 https://www.ianlewis.org/en/using-kubernetes-health-checks
 
-* Performance monitoring
+### Performance monitoring
 
 A performance monitoring solution (e.g. prometheus, dyantrace, datadog) is a requirement for a business-important application running on top of Kubernetes. In addition to monitoring the Kubernetes infrastructure the monitoring tool should be aware of application-level health and statistics too. How should this happen?
 
@@ -27,7 +27,7 @@ What statistics are generally useful for:
 
 Source: https://github.com/prometheus/prometheus/tree/master/documentation/examples/kubernetes-rabbitmq
 
-* Logging behavior
+### Logging behavior
 
 Logging to stdout is a best practice, as is using something like fluentd. But is there a "right" level of logging, is there a standard format for logs that makes ops easier?
 
