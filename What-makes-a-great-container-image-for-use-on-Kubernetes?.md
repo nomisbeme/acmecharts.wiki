@@ -2,7 +2,7 @@
 
 The [Docker packaging guidelines](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/) describe how to apply 12-factor principles to generic Docker images suitable for use with any orchestrator, or with no orchestrator at all.
 
-What's the equivalent set of best practices if I'm targeting a Kubernetes platform specifically?
+What's the equivalent set of best practices if I'm targeting a Kubernetes platform specifically? What is the pod/container level version of [this](https://github.com/kubernetes/helm/blob/master/docs/chart_best_practices/index.md)?
 
 ## Specific Questions
 
