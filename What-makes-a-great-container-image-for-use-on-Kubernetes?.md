@@ -33,4 +33,4 @@ Logging to stdout is a best practice, as is using something like fluentd. But is
 
 Ref: https://lukemarsden.github.io/docs/getting-started-guides/logging/
 
-
+### What else?
