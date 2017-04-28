@@ -33,4 +33,8 @@ Logging to stdout is a best practice, as is using something like fluentd. But is
 
 Ref: https://lukemarsden.github.io/docs/getting-started-guides/logging/
 
+### Use of labels
+
+What best practices around the use of labels e.g. http://label-schema.org/rc1/ exist to make life easier for ops?
+
 ### What else?
