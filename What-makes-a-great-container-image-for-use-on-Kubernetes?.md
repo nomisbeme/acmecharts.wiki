@@ -8,7 +8,7 @@ What's the equivalent set of best practices if I'm targeting a Kubernetes platfo
 
 ### Health checking
 
-Defining [Liveness and readiness probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/) is a best practice and improves reliability of the application as a whole by enabling the scheduler to make better decisions. Kubernetes supports many types of health checks but 
+Defining [Liveness and readiness probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/) is a best practice and improves reliability of the application as a whole by enabling the scheduler to make better decisions. Kubernetes supports many types of health checks. 
 
 What constitutes a great health check?
 
