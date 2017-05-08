@@ -38,3 +38,5 @@ Ref: https://lukemarsden.github.io/docs/getting-started-guides/logging/
 What best practices around the use of labels e.g. http://label-schema.org/rc1/ exist to make life easier for ops?
 
 ### What else?
+
+https://www.youtube.com/watch?v=16FU6U8eOdk&feature=youtu.be&t=12m34s
