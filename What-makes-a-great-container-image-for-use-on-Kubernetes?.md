@@ -39,6 +39,11 @@ What best practices around the use of labels e.g. http://label-schema.org/rc1/ e
 
 ### What else?
 
-https://www.youtube.com/watch?v=16FU6U8eOdk&feature=youtu.be&t=12m34s
-Prometheus exporters run as sidecars
-Gus prometheus best practices
+* https://www.youtube.com/watch?v=16FU6U8eOdk&feature=youtu.be&t=12m34s
+* Prometheus exporters run as sidecars
+* Gus prometheus best practices
+* https://github.com/weaveworks/consul-sidekick
+* https://github.com/weaveworks/prometheus_sql_exporter
+* https://github.com/weaveworks/docker-ansible
+* https://github.com/weaveworks/ansible-kubernetes
+* https://github.com/weaveworks/terraform-kubernetes
