@@ -37,9 +37,35 @@ Ref: https://lukemarsden.github.io/docs/getting-started-guides/logging/
 
 What best practices around the use of labels e.g. http://label-schema.org/rc1/ exist to make life easier for ops?
 
+### Vic's talk on making good charts
+* Populate the description of why the app is useful. Keyword searchable so include them.
+* Include an icon
+
+Referencing images
+* Point to the source for each of your container images
+* Make the images configurable - make sure you can configure the repo and the version
+
+Chart usability
+* Values.yml API for your app. Give users the knobs you need. Combine values+requirements for optional dependencies
+* Provide a notes.txt - usability key since it can sub values
+* Provide a simple "helm test" to smoke test the deployment
+
+Updates
+* Annotate your deployment with the sha256sum of the configuration so config changes updates the pods
+* Use maxUnavailable:0 to make rolling updates a bit safer
+
+Lifecycle management
+* Use post-install step for setup e.g. create bucket
+* Check for existence of existing PVC, create if doesn't exist.
+* Allow people to configure annotations for ingress
+
+Aim is to support two versions - default should work on 1.6 and 1.5 right now.
+
+More details: https://github.com/kubernetes/helm/blob/master/docs/charts_tips_and_tricks.md
+Ref: https://www.youtube.com/watch?v=16FU6U8eOdk&feature=youtu.be&t=12m34s
+
 ### What else?
 
-* https://www.youtube.com/watch?v=16FU6U8eOdk&feature=youtu.be&t=12m34s
 * Prometheus exporters run as sidecars
 * Gus prometheus best practices
 * https://github.com/weaveworks/consul-sidekick
