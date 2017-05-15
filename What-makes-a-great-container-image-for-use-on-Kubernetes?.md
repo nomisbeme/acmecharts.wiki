@@ -62,6 +62,7 @@ Lifecycle management
 Aim is to support two versions - default should work on 1.6 and 1.5 right now.
 
 More details: https://github.com/kubernetes/helm/blob/master/docs/charts_tips_and_tricks.md
+
 Ref: https://www.youtube.com/watch?v=16FU6U8eOdk&feature=youtu.be&t=12m34s
 
 ### What else?
