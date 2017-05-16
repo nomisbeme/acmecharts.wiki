@@ -67,7 +67,6 @@ Ref: https://www.youtube.com/watch?v=16FU6U8eOdk&feature=youtu.be&t=12m34s
 
 ### What else?
 
-* Prometheus exporters run as sidecars
 * Prometheus best practices (https://prometheus.io/docs/practices/instrumentation/, https://prometheus.io/docs/practices/alerting/) 
 
 * https://github.com/weaveworks/consul-sidekick
