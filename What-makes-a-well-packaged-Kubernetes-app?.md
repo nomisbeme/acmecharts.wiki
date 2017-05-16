@@ -42,8 +42,8 @@ What best practices around the use of labels e.g. http://label-schema.org/rc1/ e
 * Include an icon
 
 Referencing images
-* Point to the source for each of your container images
-* Make the images configurable - make sure you can configure the repo and the version
+* Point to the source for each of your container images (chart.yml)
+* Make the images configurable - make sure you can configure the repo, image and the version to use
 
 Chart usability
 * Values.yml API for your app. Give users the knobs you need. Combine values+requirements for optional dependencies
