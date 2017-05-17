@@ -49,6 +49,7 @@ Chart usability
 * Values.yml API for your app. Give users the knobs you need. Combine values+requirements for optional dependencies
 * Provide a notes.txt - usability key since it can sub values
 * Provide a simple "helm test" to smoke test the deployment
+* Use the optional feature idiom to create configurable solutions e.g optional prometheus monitoring sidecar support
 
 Updates
 * Annotate your deployment with the sha256sum of the configuration so config changes updates the pods
